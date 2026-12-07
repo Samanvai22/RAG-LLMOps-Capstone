@@ -1,0 +1,5 @@
+
+pytest
+mlflow
+numpy
+requests

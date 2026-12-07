@@ -26,3 +26,12 @@ data/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Test and CI cache
+.pytest_cache/
+
+# MLflow experiment tracking
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
